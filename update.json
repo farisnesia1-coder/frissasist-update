@@ -1,11 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 5,
+  "versionName": "1.3.1",
   "url": "https://whatsapp.com/channel/0029VbEBdTTKQuJPwJYGyK3i",
-  "notes": "Update pertama.",
+  "notes": "Tujuan AI (Google AI, Gemini, ChatGPT), tema warna, sembunyikan panel, kunci aplikasi PIN/sidik jari.",
   "minVersionCode": 1,
-  "announcement": "gajadi update sekarang, soalny masih banyak bug
-   join saluran di pengaturan info",
+  "announcement": "dah update, cek di pengaturan info",
   "searchUrl": "",
   "aiUrl": ""
 }
